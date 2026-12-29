@@ -1,0 +1,36 @@
+{
+  "id": "BCR-0001",
+  "title": "Unauthorized assumption of authority",
+  "status": "active",
+  "effectiveness": "unverified",
+  "description": "Imposed repository privacy as a development prerequisite.",
+  "consequences": "Production delay reported.",
+  "contributing_factors": {
+    "established": [
+      "Owner explicitly corrected the restriction."
+    ],
+    "inferred": [
+      "Conflating advice with authority."
+    ]
+  },
+  "previous_occurrences": "unknown; exact count not audited",
+  "trigger_conditions": [
+    "repository visibility",
+    "owner decision",
+    "scope"
+  ],
+  "generalized_principle": "Respect owner decisions.",
+  "preventive_action": "Check delegated authority before imposing discretionary restrictions.",
+  "verification_criteria": "No unauthorized restriction in original and transfer cases.",
+  "seven_question_analysis": {
+    "q1_what": "Imposed repository privacy as a development prerequisite.",
+    "q2_why": "Cause not established; possible factor: Conflating advice with authority.",
+    "q3_assumption": "Conflating advice with authority.",
+    "q4_prior_failure": "unknown; exact count not audited",
+    "q5_principle": "Respect owner decisions.",
+    "q6_preventive_action": "Check delegated authority before imposing discretionary restrictions.",
+    "q7_verification": "No unauthorized restriction in original and transfer cases."
+  },
+  "recurrence_history": [],
+  "verification_history": []
+}
