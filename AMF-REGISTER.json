@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "records": [
+    {
+      "id": "BCR-0001",
+      "path": "corrections/BCR-0001.json"
+    },
+    {
+      "id": "BCR-0002",
+      "path": "corrections/BCR-0002.json"
+    },
+    {
+      "id": "BCR-0003",
+      "path": "corrections/BCR-0003.json"
+    },
+    {
+      "id": "BCR-0004",
+      "path": "corrections/BCR-0004.json"
+    }
+  ]
+}
