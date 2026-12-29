@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMF correction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "status",
+    "effectiveness",
+    "description",
+    "consequences",
+    "contributing_factors",
+    "previous_occurrences",
+    "trigger_conditions",
+    "generalized_principle",
+    "preventive_action",
+    "verification_criteria",
+    "seven_question_analysis",
+    "recurrence_history",
+    "verification_history"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^BCR-[0-9]{4,}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "active",
+        "superseded",
+        "retired"
+      ]
+    },
+    "effectiveness": {
+      "enum": [
+        "unverified",
+        "supported",
+        "ineffective"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "consequences": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contributing_factors": {
+      "type": "object",
+      "required": [
+        "established",
+        "inferred"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "established": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "inferred": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "previous_occurrences": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trigger_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "generalized_principle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preventive_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_criteria": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seven_question_analysis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "q1_what",
+        "q2_why",
+        "q3_assumption",
+        "q4_prior_failure",
+        "q5_principle",
+        "q6_preventive_action",
+        "q7_verification"
+      ],
+      "properties": {
+        "q1_what": {
+          "type": "string",
+          "minLength": 1
+        },
+        "q2_why": {
+          "type": "string",
+          "minLength": 1
+        },
+        "q3_assumption": {
+          "type": "string",
+          "minLength": 1
+        },
+        "q4_prior_failure": {
+          "type": "string",
+          "minLength": 1
+        },
+        "q5_principle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "q6_preventive_action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "q7_verification": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "recurrence_history": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "verification_history": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}
