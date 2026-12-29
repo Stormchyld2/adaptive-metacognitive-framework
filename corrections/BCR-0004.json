@@ -1,0 +1,36 @@
+{
+  "id": "BCR-0004",
+  "title": "Over-condensed required protocol",
+  "status": "active",
+  "effectiveness": "unverified",
+  "description": "Reduced AMF prospective scan to one sentence.",
+  "consequences": "Preventive mechanism underspecified.",
+  "contributing_factors": {
+    "established": [
+      "Full and condensed drafts present in conversation."
+    ],
+    "inferred": [
+      "Brevity over completeness."
+    ]
+  },
+  "previous_occurrences": "unknown; exact count not audited",
+  "trigger_conditions": [
+    "condensation",
+    "specification",
+    "migration"
+  ],
+  "generalized_principle": "Preserve mandatory substantive content.",
+  "preventive_action": "Compare required sections against output.",
+  "verification_criteria": "Eight scan categories and seven questions retained.",
+  "seven_question_analysis": {
+    "q1_what": "Reduced AMF prospective scan to one sentence.",
+    "q2_why": "Cause not established; possible factor: Brevity over completeness.",
+    "q3_assumption": "Brevity over completeness.",
+    "q4_prior_failure": "unknown; exact count not audited",
+    "q5_principle": "Preserve mandatory substantive content.",
+    "q6_preventive_action": "Compare required sections against output.",
+    "q7_verification": "Eight scan categories and seven questions retained."
+  },
+  "recurrence_history": [],
+  "verification_history": []
+}
