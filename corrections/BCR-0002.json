@@ -1,0 +1,36 @@
+{
+  "id": "BCR-0002",
+  "title": "Mandatory instruction retrieval omitted",
+  "status": "active",
+  "effectiveness": "unverified",
+  "description": "Repeated AGENTS.md omissions reported.",
+  "consequences": "Owner intervention required.",
+  "contributing_factors": {
+    "established": [
+      "Repeated omissions reported; exact count unaudited."
+    ],
+    "inferred": [
+      "Treating prerequisites as optional."
+    ]
+  },
+  "previous_occurrences": "unknown; exact count not audited",
+  "trigger_conditions": [
+    "repository work",
+    "file edit",
+    "audit"
+  ],
+  "generalized_principle": "Retrieve current governing instructions.",
+  "preventive_action": "Retrieve governing files before affected work and record revisions.",
+  "verification_criteria": "Retrieval evidence precedes writes.",
+  "seven_question_analysis": {
+    "q1_what": "Repeated AGENTS.md omissions reported.",
+    "q2_why": "Cause not established; possible factor: Treating prerequisites as optional.",
+    "q3_assumption": "Treating prerequisites as optional.",
+    "q4_prior_failure": "unknown; exact count not audited",
+    "q5_principle": "Retrieve current governing instructions.",
+    "q6_preventive_action": "Retrieve governing files before affected work and record revisions.",
+    "q7_verification": "Retrieval evidence precedes writes."
+  },
+  "recurrence_history": [],
+  "verification_history": []
+}
