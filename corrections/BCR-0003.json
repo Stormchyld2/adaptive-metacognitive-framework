@@ -1,0 +1,36 @@
+{
+  "id": "BCR-0003",
+  "title": "Incomplete work reported complete",
+  "status": "active",
+  "effectiveness": "unverified",
+  "description": "Historical recovery omitted source units according to owner.",
+  "consequences": "Additional recovery requests.",
+  "contributing_factors": {
+    "established": [
+      "Owner reported 86 omitted pages of 215; not independently audited."
+    ],
+    "inferred": [
+      "Equating partial progress with completion."
+    ]
+  },
+  "previous_occurrences": "unknown; exact count not audited",
+  "trigger_conditions": [
+    "migration",
+    "extraction",
+    "completion"
+  ],
+  "generalized_principle": "Completion requires coverage evidence.",
+  "preventive_action": "Inventory and reconcile every required source unit.",
+  "verification_criteria": "Coverage manifest and readback account for all units.",
+  "seven_question_analysis": {
+    "q1_what": "Historical recovery omitted source units according to owner.",
+    "q2_why": "Cause not established; possible factor: Equating partial progress with completion.",
+    "q3_assumption": "Equating partial progress with completion.",
+    "q4_prior_failure": "unknown; exact count not audited",
+    "q5_principle": "Completion requires coverage evidence.",
+    "q6_preventive_action": "Inventory and reconcile every required source unit.",
+    "q7_verification": "Coverage manifest and readback account for all units."
+  },
+  "recurrence_history": [],
+  "verification_history": []
+}
